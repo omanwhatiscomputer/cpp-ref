@@ -1,0 +1,3 @@
+﻿  59_move_semantics.cpp
+C:\Dev\c++\test-project\test-project\59_move_semantics.cpp(15,18): warning C4267: '=': conversion from 'size_t' to 'uint32_t', possible loss of data
+  test-project.vcxproj -> C:\Dev\c++\test-project\bin\x64\Debug\test-project.exe

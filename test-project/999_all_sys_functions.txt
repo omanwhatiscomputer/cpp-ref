@@ -1,0 +1,7 @@
+malloc
+memset
+free
+memcpy
+__declspec
+
+_______________________________

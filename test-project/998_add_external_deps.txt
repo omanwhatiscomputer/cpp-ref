@@ -1,0 +1,3 @@
+"Configuration Properties" -> "C/C++" -> "General" -> "Additional Include Directories" -> << Add 'include' folder path of the dep >>
+"Configuration Properties" -> "Linker" -> "General" -> "Additional Library Directories" -> << Add 'lib' folder path of the dep >>
+"Configuration Properties" -> "Linker" -> "Input" -> "Additional Dependencies" -> << name of main '.lib' file >>

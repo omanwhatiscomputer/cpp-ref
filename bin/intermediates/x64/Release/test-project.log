@@ -1,0 +1,178 @@
+﻿  10_constructor.cpp
+  11_destructor.cpp
+  12_inheritance.cpp
+  14_strings.cpp
+C:\Dev\c++\test-project\test-project\14_strings.cpp(40,15): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Dev\c++\test-project\test-project\14_strings.cpp(47,10): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  15_member_initializer_list.cpp
+  16_const.cpp
+  18_the_new_keyword.cpp
+  17_instantiating_class.cpp
+  19_virtual_functions.cpp
+  20_interfaces-or-pure-virtual-functions.cpp
+  21_visibility.cpp
+  22_arrays.cpp
+C:\Dev\c++\test-project\test-project\22_arrays.cpp(66,8): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  23_mutable.cpp
+  25_implicit_conversion_and_explicit.cpp
+  24_ternary_operator.cpp
+  26_operators_overloading.cpp
+  27_this.cpp
+  28_smart_pointer.cpp
+  29_copying.cpp
+  29_copy_constructor.cpp
+C:\Dev\c++\test-project\test-project\29_copy_constructor.cpp(14,18): warning C4267: '=': conversion from 'size_t' to 'unsigned int', possible loss of data
+  Compiling...
+  30_arrow_operator.cpp
+  30_arrow_operator_serialization.cpp
+C:\Dev\c++\test-project\test-project\30_arrow_operator_serialization.cpp(17,17): warning C4311: 'type cast': pointer truncation from 'float *' to 'int'
+C:\Dev\c++\test-project\test-project\30_arrow_operator_serialization.cpp(17,17): warning C4302: 'type cast': truncation from 'float *' to 'int'
+C:\Dev\c++\test-project\test-project\30_arrow_operator_serialization.cpp(18,17): warning C4311: 'type cast': pointer truncation from 'float *' to 'int'
+C:\Dev\c++\test-project\test-project\30_arrow_operator_serialization.cpp(18,17): warning C4302: 'type cast': truncation from 'float *' to 'int'
+C:\Dev\c++\test-project\test-project\30_arrow_operator_serialization.cpp(19,17): warning C4311: 'type cast': pointer truncation from 'float *' to 'int'
+C:\Dev\c++\test-project\test-project\30_arrow_operator_serialization.cpp(19,17): warning C4302: 'type cast': truncation from 'float *' to 'int'
+  31_header_guards.cpp
+  32_std_array.cpp
+  32_std_vectors.cpp
+C:\Dev\c++\test-project\test-project\32_std_vectors.cpp(25,11): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  32_std_vectors_optimized.cpp
+  33_local_static.cpp
+  33_singleton.cpp
+  33_singleton_better.cpp
+  34_return_multiple_vals.cpp
+  35_templates.cpp
+C:\Dev\c++\test-project\test-project\35_templates.cpp(76,18): warning C4101: 'arr3': unreferenced local variable
+  36_macros.cpp
+C:\Dev\c++\test-project\test-project\36_macros.cpp(19,1): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  37_auto_keyword.cpp
+  38_function_pointers.cpp
+  39_lambda.cpp
+  3_functions.cpp
+  0_cpp_compiler.cpp
+  0_log.cpp
+  1_preprocessors.cpp
+  2_variables.cpp
+C:\Dev\c++\test-project\test-project\2_variables.cpp(6,6): warning C4101: 'a': unreferenced local variable
+C:\Dev\c++\test-project\test-project\2_variables.cpp(10,7): warning C4101: 'e': unreferenced local variable
+C:\Dev\c++\test-project\test-project\2_variables.cpp(7,15): warning C4101: 'b': unreferenced local variable
+C:\Dev\c++\test-project\test-project\2_variables.cpp(11,12): warning C4101: 'f': unreferenced local variable
+C:\Dev\c++\test-project\test-project\2_variables.cpp(18,7): warning C4101: 'i': unreferenced local variable
+C:\Dev\c++\test-project\test-project\2_variables.cpp(8,7): warning C4101: 'c': unreferenced local variable
+C:\Dev\c++\test-project\test-project\2_variables.cpp(9,8): warning C4101: 'd': unreferenced local variable
+  Compiling...
+  40_namespace.cpp
+  41_threads.cpp
+  42_timing.cpp
+  44_sorting.cpp
+  45_type_punning.cpp
+  46a_unions.cpp
+  46b_unions.cpp
+  46_unions.cpp
+  47_virtual_destructors.cpp
+  48_casting.cpp
+  49_precompiled_headers.cpp
+  4_header_files.cpp
+  4_log.cpp
+  50_dynamic_casting.cpp
+  51_structured_bindings.cpp
+C:\Dev\c++\test-project\test-project\51_structured_bindings.cpp(24,8): error C2429: language feature 'structured bindings' requires compiler flag '/std:c++17'
+  52_optional_data.cpp
+C:\Dev\c++\test-project\test-project\52_optional_data.cpp(6,6): error C2039: 'optional': is not a member of 'std'
+  C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.38.33130\include\fstream(20,1):
+  see declaration of 'std'
+  
+C:\Dev\c++\test-project\test-project\52_optional_data.cpp(6,14): error C2143: syntax error: missing ';' before '<'
+C:\Dev\c++\test-project\test-project\52_optional_data.cpp(6,14): error C4430: missing type specifier - int assumed. Note: C++ does not support default-int
+C:\Dev\c++\test-project\test-project\52_optional_data.cpp(6,14): error C2059: syntax error: '<'
+C:\Dev\c++\test-project\test-project\52_optional_data.cpp(7,1): error C2143: syntax error: missing ';' before '{'
+C:\Dev\c++\test-project\test-project\52_optional_data.cpp(7,1): error C2447: '{': missing function header (old-style formal list?)
+C:\Dev\c++\test-project\test-project\52_optional_data.cpp(25,7): error C2039: 'optional': is not a member of 'std'
+  C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.38.33130\include\fstream(20,1):
+  see declaration of 'std'
+  
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.38.33130\include\optional(11): warning STL4038: The contents of <optional> are available only with C++17 or later.
+C:\Dev\c++\test-project\test-project\52_optional_data.cpp(25,21): error C2275: 'std::string': expected an expression instead of a type
+C:\Dev\c++\test-project\test-project\52_optional_data.cpp(25,29): error C2065: 'data': undeclared identifier
+C:\Dev\c++\test-project\test-project\52_optional_data.cpp(25,36): error C3861: 'readFileAsString': identifier not found
+C:\Dev\c++\test-project\test-project\52_optional_data.cpp(27,22): error C2065: 'data': undeclared identifier
+C:\Dev\c++\test-project\test-project\52_optional_data.cpp(29,6): error C2065: 'data': undeclared identifier
+  53_multiple_dtypes_in_single_var.cpp
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.38.33130\include\variant(12): warning STL4038: The contents of <variant> are available only with C++17 or later.
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.38.33130\include\optional(11): warning STL4038: The contents of <optional> are available only with C++17 or later.
+C:\Dev\c++\test-project\test-project\53_multiple_dtypes_in_single_var.cpp(15,6): error C2039: 'variant': is not a member of 'std'
+  C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.38.33130\include\iostream(18,1):
+  see declaration of 'std'
+  
+C:\Dev\c++\test-project\test-project\53_multiple_dtypes_in_single_var.cpp(15,13): error C2143: syntax error: missing ';' before '<'
+C:\Dev\c++\test-project\test-project\53_multiple_dtypes_in_single_var.cpp(15,13): error C4430: missing type specifier - int assumed. Note: C++ does not support default-int
+C:\Dev\c++\test-project\test-project\53_multiple_dtypes_in_single_var.cpp(15,13): error C2059: syntax error: '<'
+C:\Dev\c++\test-project\test-project\53_multiple_dtypes_in_single_var.cpp(16,1): error C2143: syntax error: missing ';' before '{'
+C:\Dev\c++\test-project\test-project\53_multiple_dtypes_in_single_var.cpp(16,1): error C2447: '{': missing function header (old-style formal list?)
+C:\Dev\c++\test-project\test-project\53_multiple_dtypes_in_single_var.cpp(26,7): error C2039: 'variant': is not a member of 'std'
+  C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.38.33130\include\iostream(18,1):
+  see declaration of 'std'
+  
+C:\Dev\c++\test-project\test-project\53_multiple_dtypes_in_single_var.cpp(26,20): error C2275: 'std::string': expected an expression instead of a type
+C:\Dev\c++\test-project\test-project\53_multiple_dtypes_in_single_var.cpp(26,28): error C2062: type 'int' unexpected
+C:\Dev\c++\test-project\test-project\53_multiple_dtypes_in_single_var.cpp(27,2): error C2065: 'data': undeclared identifier
+C:\Dev\c++\test-project\test-project\53_multiple_dtypes_in_single_var.cpp(28,2): error C2065: 'data': undeclared identifier
+C:\Dev\c++\test-project\test-project\53_multiple_dtypes_in_single_var.cpp(31,42): error C2065: 'data': undeclared identifier
+C:\Dev\c++\test-project\test-project\53_multiple_dtypes_in_single_var.cpp(36,24): error C2039: 'get_if': is not a member of 'std'
+  C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.38.33130\include\iostream(18,1):
+  see declaration of 'std'
+  
+C:\Dev\c++\test-project\test-project\53_multiple_dtypes_in_single_var.cpp(36,24): error C2065: 'get_if': undeclared identifier
+C:\Dev\c++\test-project\test-project\53_multiple_dtypes_in_single_var.cpp(36,36): error C2275: 'std::string': expected an expression instead of a type
+C:\Dev\c++\test-project\test-project\53_multiple_dtypes_in_single_var.cpp(36,45): error C2065: 'data': undeclared identifier
+C:\Dev\c++\test-project\test-project\53_multiple_dtypes_in_single_var.cpp(36,11): error C3536: 'value': cannot be used before it is initialized
+C:\Dev\c++\test-project\test-project\53_multiple_dtypes_in_single_var.cpp(39,20): error C2100: illegal indirection
+C:\Dev\c++\test-project\test-project\53_multiple_dtypes_in_single_var.cpp(39,18): error C2440: 'initializing': cannot convert from 'int' to 'std::string &'
+  54_any_data_in_one_var.cpp
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.38.33130\include\any(12): warning STL4038: The contents of <any> are available only with C++17 or later.
+  55_std_async.cpp
+  56_string_optimization.cpp
+C:\Dev\c++\test-project\test-project\56_string_optimization.cpp(42,7): error C2039: 'string_view': is not a member of 'std'
+  C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.38.33130\include\string(23,1):
+  see declaration of 'std'
+  
+C:\Dev\c++\test-project\test-project\56_string_optimization.cpp(42,7): error C2065: 'string_view': undeclared identifier
+C:\Dev\c++\test-project\test-project\56_string_optimization.cpp(42,19): error C2146: syntax error: missing ';' before identifier 'fname'
+C:\Dev\c++\test-project\test-project\56_string_optimization.cpp(42,19): error C3861: 'fname': identifier not found
+C:\Dev\c++\test-project\test-project\56_string_optimization.cpp(43,7): error C2039: 'string_view': is not a member of 'std'
+  C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.38.33130\include\string(23,1):
+  see declaration of 'std'
+  
+C:\Dev\c++\test-project\test-project\56_string_optimization.cpp(43,7): error C2065: 'string_view': undeclared identifier
+C:\Dev\c++\test-project\test-project\56_string_optimization.cpp(43,19): error C2146: syntax error: missing ';' before identifier 'lname'
+C:\Dev\c++\test-project\test-project\56_string_optimization.cpp(43,19): error C3861: 'lname': identifier not found
+C:\Dev\c++\test-project\test-project\56_string_optimization.cpp(45,2): error C2065: 'fname': undeclared identifier
+C:\Dev\c++\test-project\test-project\56_string_optimization.cpp(46,2): error C2065: 'lname': undeclared identifier
+C:\Dev\c++\test-project\test-project\56_string_optimization.cpp(53,7): error C2039: 'string_view': is not a member of 'std'
+  C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.38.33130\include\string(23,1):
+  see declaration of 'std'
+  
+C:\Dev\c++\test-project\test-project\56_string_optimization.cpp(53,7): error C2065: 'string_view': undeclared identifier
+C:\Dev\c++\test-project\test-project\56_string_optimization.cpp(53,19): error C2146: syntax error: missing ';' before identifier 'fname1'
+C:\Dev\c++\test-project\test-project\56_string_optimization.cpp(53,19): error C3861: 'fname1': identifier not found
+C:\Dev\c++\test-project\test-project\56_string_optimization.cpp(54,7): error C2039: 'string_view': is not a member of 'std'
+  C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.38.33130\include\string(23,1):
+  see declaration of 'std'
+  
+C:\Dev\c++\test-project\test-project\56_string_optimization.cpp(54,7): error C2065: 'string_view': undeclared identifier
+C:\Dev\c++\test-project\test-project\56_string_optimization.cpp(54,19): error C2146: syntax error: missing ';' before identifier 'lname1'
+C:\Dev\c++\test-project\test-project\56_string_optimization.cpp(54,19): error C3861: 'lname1': identifier not found
+C:\Dev\c++\test-project\test-project\56_string_optimization.cpp(56,2): error C2065: 'fname1': undeclared identifier
+C:\Dev\c++\test-project\test-project\56_string_optimization.cpp(57,2): error C2065: 'lname1': undeclared identifier
+  Compiling...
+  57_track_memory_allocation.cpp
+  59_move_semantics.cpp
+C:\Dev\c++\test-project\test-project\59_move_semantics.cpp(10,18): warning C4267: '=': conversion from 'size_t' to 'uint32_t', possible loss of data
+  5_pointers.cpp
+  6_references.cpp
+  7_classes.cpp
+  8a_static.cpp
+  8b_static.cpp
+  8c_static.cpp
+  13_stack_v_heap.cpp
+  43_nd_array.cpp
+  58_lValues_and_rValues.cpp
